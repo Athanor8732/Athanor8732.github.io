@@ -127,6 +127,24 @@
 .gallery figure{ margin:0; border-radius:10px; overflow:hidden; border:1px solid var(--panel-border); background:var(--surface); }
 .gallery img{ width:100%; height:150px; object-fit:cover; display:block; }
 .gallery figcaption{ padding:8px 10px; font-size:0.68rem; color:var(--muted); line-height:1.4; }
+.campaign-card{
+  background:linear-gradient(150deg, rgba(var(--cyan-rgb),0.06), rgba(255,255,255,0.02));
+  border:1px solid var(--panel-border); border-left:3px solid var(--cyan);
+  border-radius:14px; padding:20px 22px; margin-bottom:22px;
+}
+.campaign-card .campaign-when{ margin:0 0 4px; color:var(--cyan); font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; }
+.campaign-card h3{ margin:0 0 8px; font-family:var(--sans); font-size:1.12rem; color:#fff; line-height:1.35; }
+.campaign-card p{ margin:12px 0 0; color:#dbe6e8; font-size:0.86rem; line-height:1.7; }
+.campaign-card .gallery{ margin-top:16px; }
+.campaign-card .gallery .wide{ grid-column:1 / -1; }
+.campaign-card .gallery .wide img{ height:auto; aspect-ratio:1000 / 462; }
+.campaign-card .gallery .tall{ grid-column:2; grid-row:2 / span 2; }
+.campaign-card .gallery .tall img{ height:342px; object-position:50% 30%; }
+@media (max-width:640px){
+  .campaign-card{ padding:16px 16px; }
+  .campaign-card .gallery .tall{ grid-column:auto; grid-row:auto; }
+  .campaign-card .gallery .tall img{ height:auto; aspect-ratio:591 / 640; object-position:50% 22%; }
+}
 .map-panel{ background:var(--panel); border:1px solid var(--panel-border); border-radius:12px; padding:20px; margin-bottom:18px; }
 .map-panel h3{ margin:0 0 4px; font-family:var(--sans); font-size:1rem; color:#fff; text-align:center; }
 .map-panel .map-note{ text-align:center; color:var(--muted); font-size:0.72rem; margin:0 0 14px; }
@@ -489,6 +507,32 @@
     <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span><span class="divider-dot"></span></div>
     <h2 class="section reveal" id="terreny">Al terreny</h2>
     <p class="section-sub">Campanyes de mostreig i geofísica a la costa del Garraf i Sitges</p>
+
+    <article class="campaign-card reveal" aria-labelledby="mb01-title">
+      <p class="campaign-when">Darrera campanya · 2 i 3 de desembre de 2026</p>
+      <h3 id="mb01-title">Cartografia multifeix del fons marí del Garraf</h3>
+      <div class="pt-meta"><span>PT3 · GMAR-UB</span><span>Embarcació <i>Caribdis</i></span><span>Sonda Kongsberg EM 2042</span></div>
+      <p>Durant dues jornades hem escombrat el fons marí davant dels penya-segats del Garraf amb una sonda multifeix portàtil d'alta resolució del servei MAPsubLAB, a bord de l'embarcació de recerca <i>Caribdis</i>. La sonda mesura la profunditat i la intensitat del senyal que retorna el fons, que indica si és de roca, de grava o de sorra. Amb aquestes dades busquem les depressions i els canvis sobtats que poden marcar els punts per on l'aigua de l'aqüífer càrstic brolla al mar.</p>
+      <p>És el primer pas del PT3: la cartografia servirà per triar les zones on els altres equips del consorci mesuraran traçadors químics i fluxos d'aigua.</p>
+      <div class="gallery">
+        <figure class="wide">
+          <img src="../img/impas/mb01-penya-segats.jpg" width="1000" height="462" alt="Penya-segats calcaris del massís del Garraf vistos des del mar, amb una galeria d'arcades de la via del tren arran d'aigua" loading="lazy" decoding="async" />
+          <figcaption>Els penya-segats calcaris del Garraf, des de la línia de navegació</figcaption>
+        </figure>
+        <figure>
+          <img src="../img/impas/mb01-adquisicio.jpg" width="1000" height="462" alt="Investigador a bord seguint l'adquisició de dades de la sonda multifeix en una pantalla" loading="lazy" decoding="async" />
+          <figcaption>Control de l'adquisició multifeix a bord</figcaption>
+        </figure>
+        <figure class="tall">
+          <img src="../img/impas/mb01-pont.jpg" width="591" height="1280" alt="Pont de comandament del Caribdis amb el plòter de navegació i la costa del Garraf al fons" loading="lazy" decoding="async" />
+          <figcaption>Navegació al llarg de les línies planificades</figcaption>
+        </figure>
+        <figure>
+          <img src="../img/impas/mb01-proa.jpg" width="1000" height="462" alt="Tres membres de l'equip treballant amb instrumentació a la proa del Caribdis, amb la costa del Garraf al fons" loading="lazy" decoding="async" />
+          <figcaption>Preparació d'instruments a coberta</figcaption>
+        </figure>
+      </div>
+    </article>
 
     <div class="gallery reveal">
       <figure>

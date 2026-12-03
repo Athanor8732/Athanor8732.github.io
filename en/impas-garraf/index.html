@@ -127,6 +127,24 @@
 .gallery figure{ margin:0; border-radius:10px; overflow:hidden; border:1px solid var(--panel-border); background:var(--surface); }
 .gallery img{ width:100%; height:150px; object-fit:cover; display:block; }
 .gallery figcaption{ padding:8px 10px; font-size:0.68rem; color:var(--muted); line-height:1.4; }
+.campaign-card{
+  background:linear-gradient(150deg, rgba(var(--cyan-rgb),0.06), rgba(255,255,255,0.02));
+  border:1px solid var(--panel-border); border-left:3px solid var(--cyan);
+  border-radius:14px; padding:20px 22px; margin-bottom:22px;
+}
+.campaign-card .campaign-when{ margin:0 0 4px; color:var(--cyan); font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; }
+.campaign-card h3{ margin:0 0 8px; font-family:var(--sans); font-size:1.12rem; color:#fff; line-height:1.35; }
+.campaign-card p{ margin:12px 0 0; color:#dbe6e8; font-size:0.86rem; line-height:1.7; }
+.campaign-card .gallery{ margin-top:16px; }
+.campaign-card .gallery .wide{ grid-column:1 / -1; }
+.campaign-card .gallery .wide img{ height:auto; aspect-ratio:1000 / 462; }
+.campaign-card .gallery .tall{ grid-column:2; grid-row:2 / span 2; }
+.campaign-card .gallery .tall img{ height:342px; object-position:50% 30%; }
+@media (max-width:640px){
+  .campaign-card{ padding:16px 16px; }
+  .campaign-card .gallery .tall{ grid-column:auto; grid-row:auto; }
+  .campaign-card .gallery .tall img{ height:auto; aspect-ratio:591 / 640; object-position:50% 22%; }
+}
 .map-panel{ background:var(--panel); border:1px solid var(--panel-border); border-radius:12px; padding:20px; margin-bottom:18px; }
 .map-panel h3{ margin:0 0 4px; font-family:var(--sans); font-size:1rem; color:#fff; text-align:center; }
 .map-panel .map-note{ text-align:center; color:var(--muted); font-size:0.72rem; margin:0 0 14px; }
@@ -489,6 +507,32 @@
     <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span><span class="divider-dot"></span></div>
     <h2 class="section reveal" id="fieldwork">In the field</h2>
     <p class="section-sub">Sampling and geophysical campaigns along the Garraf coast and Sitges</p>
+
+    <article class="campaign-card reveal" aria-labelledby="mb01-title">
+      <p class="campaign-when">Latest campaign · 2–3 December 2026</p>
+      <h3 id="mb01-title">Multibeam mapping of the Garraf seafloor</h3>
+      <div class="pt-meta"><span>WP3 · GMAR-UB</span><span>R/V <i>Caribdis</i></span><span>Kongsberg EM 2042 sonar</span></div>
+      <p>Over two days we surveyed the seafloor off the Garraf cliffs with a high-resolution portable multibeam echosounder from the MAPsubLAB service, on board the research vessel <i>Caribdis</i>. The sonar measures water depth and the strength of the signal returned by the seabed, which tells rock from gravel or sand. With these data we look for depressions and abrupt changes that may mark the points where water from the karst aquifer flows out into the sea.</p>
+      <p>This is the first step of WP3: the map will guide where the other consortium teams measure chemical tracers and water fluxes.</p>
+      <div class="gallery">
+        <figure class="wide">
+          <img src="../../img/impas/mb01-penya-segats.jpg" width="1000" height="462" alt="Limestone cliffs of the Garraf Massif seen from the sea, with an arcaded railway gallery at the waterline" loading="lazy" decoding="async" />
+          <figcaption>The Garraf limestone cliffs, seen from the survey line</figcaption>
+        </figure>
+        <figure>
+          <img src="../../img/impas/mb01-adquisicio.jpg" width="1000" height="462" alt="Researcher on board monitoring multibeam data acquisition on a screen" loading="lazy" decoding="async" />
+          <figcaption>Monitoring multibeam acquisition on board</figcaption>
+        </figure>
+        <figure class="tall">
+          <img src="../../img/impas/mb01-pont.jpg" width="591" height="1280" alt="Wheelhouse of the Caribdis with the navigation chartplotter and the Garraf coast ahead" loading="lazy" decoding="async" />
+          <figcaption>Steering along the planned survey lines</figcaption>
+        </figure>
+        <figure>
+          <img src="../../img/impas/mb01-proa.jpg" width="1000" height="462" alt="Three team members handling instruments on the bow of the Caribdis, with the Garraf coast behind" loading="lazy" decoding="async" />
+          <figcaption>Preparing instruments on deck</figcaption>
+        </figure>
+      </div>
+    </article>
 
     <div class="gallery reveal">
       <figure>
