@@ -87,7 +87,7 @@ PAGES = {
     },
     "impas-garraf/index.html": {
         "title": "IMPAS-Garraf · Marc Cerdà i Domènech",
-        "description": "Projecte d'investigació sobre els impactes de la descàrrega d'aigua subterrània als ecosistemes marins del Garraf. Finançat per l'Agència Catalana de l'Aigua (2024–2027).",
+        "description": "Projecte d'investigació sobre els impactes de la descàrrega d'aigua subterrània als ecosistemes marins del Garraf. Finançat per l'Agència Catalana de l'Aigua (2025–2028).",
         "type": "website",
         "image": "img/impas/hero-campanya.jpg",
         "jsonld": "project_impas",
@@ -157,7 +157,7 @@ PAGES_EN = {
     },
     "en/impas-garraf/index.html": {
         "title": "IMPAS-Garraf · Marc Cerdà i Domènech",
-        "description": "Research project on the impacts of submarine groundwater discharge on the marine ecosystems of the Garraf. Funded by the Catalan Water Agency (2024–2027).",
+        "description": "Research project on the impacts of submarine groundwater discharge on the marine ecosystems of the Garraf. Funded by the Catalan Water Agency (2025–2028).",
         "type": "website",
         "image": "img/impas/hero-campanya.jpg",
         "jsonld": "project_impas",
