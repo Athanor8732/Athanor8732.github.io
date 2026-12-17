@@ -53,6 +53,8 @@ CSS = """
 .article-hero{ width:100%; max-height:340px; object-fit:cover; border-radius:12px; margin-bottom:26px; }
 .article-meta{ text-align:center; color:var(--muted); font-size:0.8rem; margin:0 0 34px; text-transform:uppercase; letter-spacing:0.06em; }
 .article-body p{ font-size:1.02rem; line-height:1.75; color:#dbe6e8; margin:0 0 22px; }
+.article-body h2{ font-family:var(--sans); font-size:1.25rem; color:#fff; margin:38px 0 16px; line-height:1.35; }
+.article-body em{ font-style:italic; }
 .article-body blockquote{
   margin:32px 0; padding:4px 0 4px 22px; border-left:3px solid var(--cyan);
   font-family:var(--sans); font-style:italic; font-size:1.2rem; color:#fff;
@@ -137,6 +139,11 @@ HAMBURGER_SCRIPT = """<script id="hamburger-init">
   </script>"""
 
 
+def inline(text):
+    """Escapa el text i converteix *cursiva* en <em>. Res més de Markdown."""
+    return re.sub(r"\*([^*\n]+)\*", r"<em>\1</em>", html.escape(text))
+
+
 def parse_post(path):
     text = path.read_text(encoding="utf-8")
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
@@ -151,11 +158,13 @@ def parse_post(path):
     blocks = [b.strip() for b in re.split(r"\n\s*\n", body_raw.strip()) if b.strip()]
     html_parts = []
     for b in blocks:
-        if b.startswith(">"):
+        if b.startswith("## "):
+            html_parts.append(f"<h2>{inline(b[3:].strip())}</h2>")
+        elif b.startswith(">"):
             quote = b.lstrip(">").strip()
-            html_parts.append(f"<blockquote>{html.escape(quote)}</blockquote>")
+            html_parts.append(f"<blockquote>{inline(quote)}</blockquote>")
         else:
-            html_parts.append(f"<p>{html.escape(b)}</p>")
+            html_parts.append(f"<p>{inline(b)}</p>")
     fm["body_html"] = "\n".join(html_parts)
     return fm
 
@@ -209,6 +218,8 @@ def render_post(p):
         host = urlparse(p["source_url"]).netloc.replace("www.", "")
         source_html = f"""<p class="source-note">{html.escape(p.get('source_note',''))} —
       <a href="{p['source_url']}" target="_blank" rel="noopener">llegeix l'original a {html.escape(host)}</a></p>"""
+    elif p.get("source_note"):
+        source_html = f"""<p class="source-note">{html.escape(p['source_note'])}</p>"""
     return f"""<!DOCTYPE html>
 <html lang="ca">
 <head>
