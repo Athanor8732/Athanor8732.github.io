@@ -4,7 +4,7 @@ title_en: Criminal anthropology: biological determinism applied to "delinquency"
 excerpt_en: A 2012 essay, revised in 2026, on Broca's craniometry, Lombroso's criminal anthropology, the racist origin of the term "mongolism" and how determinism still shapes social policy, news headlines and schooling.
 slug: antropologia-criminal-determinisme-biologic
 date: 2026-12-17
-date_display: 17 de desembre de 2026
+date_display: Escrit el febrer de 2012 · revisat el desembre de 2026
 excerpt: De la craniometria de Broca a l'uomo delinquente de Lombroso: com el determinisme biològic va convertir la pobresa i la diferència en una qüestió d'herència, i per què aquesta lògica encara ressona avui en les polítiques socials, els titulars i l'escola.
 image: img/posts/lombroso.jpg
 image_alt: Retrat fotogràfic de Cesare Lombroso, cap al 1900
